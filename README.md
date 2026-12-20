@@ -4,7 +4,7 @@
 
 A one-line product review of an alarm clock, written by `main.py` to `/output/entry.txt` (88 characters, under the 140-character cap).
 
-Bounty: https://make.fun/bounty/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5
+Bounty: [make.fun bounty page](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5)
 
 > ★☆☆☆☆ It glows all night, then shrieks at 6:30 exactly as I programmed it. Unforgivable.
 
